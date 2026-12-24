@@ -1,0 +1,39 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Archives and temporary files
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.tmp
+*.swp
+
+# Reproducible outputs from compare.py; regenerate before rebuilding report
+/outputs/
+/figures/
+/report.html
